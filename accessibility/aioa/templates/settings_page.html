@@ -1,0 +1,50 @@
+{#
+  ---------------------------------------------------------------------------
+  Settings page (the part inside the Django admin's content area)
+  ---------------------------------------------------------------------------
+  Same sections as the reference layout.html. The <head>, stylesheets and scripts
+  are printed by the admin template (templates/admin/accessibility/settings.html),
+  so this file only holds the page itself.
+
+  page: set by accessibility/aioa/render.py (domain, name, email, csrf_token, route_url)
+#}
+{%- set boot = {
+  'domain': page.domain,
+  'name': page.name,
+  'email': page.email,
+  'iconBase': cfg.AIOA_ICON_BASE,
+  'defaultColor': cfg.AIOA_DEFAULT_COLOR,
+  'routeUrl': page.route_url,
+  'csrfToken': page.csrf_token,
+  'dashboardUrl': page.route_url ~ '?action=openDashboard',
+  'apiUpdateUrl': cfg.AIOA_API_BASE ~ 'widget-setting-update-platform',
+  'geoApiUrl': cfg.AIOA_GEO_API,
+} -%}
+<div class="aioa-root" id="aioa-root">
+
+  <!-- Applies the theme to this page before the first paint (no flash) -->
+  <script src="{{ asset('js/theme-init.js') }}"></script>
+
+  <div class="aioa-page">
+
+    {% include 'partials/header.html' %}
+
+    <div class="aioa-main">
+      {% include 'partials/status.html' %}
+
+      <!-- Settings (shown once loading has finished) -->
+      <div id="settings_block" hidden>
+        {% include 'partials/upgrade-banner.html' %}
+        {% include 'partials/paid-banner.html' %}
+        {% include 'partials/site-strip.html' %}
+        {% include 'partials/settings-form.html' %}
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notifications (js/ui.js) -->
+  <div class="aioa-toasts" id="toasts" aria-live="polite"></div>
+
+  <!-- Boot data for the scripts -->
+  <script id="aioa-boot" type="application/json">{{ boot | tojson }}</script>
+</div>

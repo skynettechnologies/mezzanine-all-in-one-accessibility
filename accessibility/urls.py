@@ -1,2 +1,0 @@
-# accessibility/urls.py
-

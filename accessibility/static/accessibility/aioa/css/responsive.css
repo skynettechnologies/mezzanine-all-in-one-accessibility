@@ -1,0 +1,105 @@
+/**
+ * All in One Accessibility settings
+ * responsive.css
+ *
+ * Tablet (<= 720px) and phone (<= 600px) overrides, and reduced motion.
+ */
+
+@media (max-width: 720px) {
+  .aioa-root .aioa-columns,
+  .aioa-root .aioa-pair { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .aioa-root .aioa-page { padding: 16px 16px 36px; }
+
+  .aioa-root .aioa-logo { width: 42px; height: 42px; }
+
+  .aioa-root .aioa-brand h1 { font-size: 18px; }
+
+  .aioa-root .aioa-card { padding: 18px; }
+
+  .aioa-root .aioa-notice { padding: 18px; }
+
+  /* Full width buttons in the notices */
+
+  .aioa-root .aioa-notice-action { width: 100%; }
+
+  .aioa-root .aioa-notice-action .aioa-btn { width: 100%; }
+
+  .aioa-root .aioa-upgrade { padding: 18px 18px 16px; }
+
+  .aioa-root .aioa-upgrade h2 { font-size: 21px; }
+
+  .aioa-root .aioa-upgrade-cta,
+  .aioa-root .aioa-btn-white { width: 100%; }
+
+  /* Position options: glyph above the label */
+
+  .aioa-root .aioa-pos-label { flex-direction: column; justify-content: center; gap: 5px; padding: 9px 4px; font-size: 13px; text-align: center; }
+
+  /* Live preview chip: icon only */
+
+  .aioa-root .aioa-live { padding: 4px; }
+
+  .aioa-root .aioa-live-text { display: none; }
+
+  .aioa-root .aioa-offset-row { grid-template-columns: 1fr 1fr; }
+
+  .aioa-root .aioa-offset-row .aioa-label { grid-column: 1 / -1; }
+
+  .aioa-root .aioa-icon-grid { grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 10px; }
+
+  .aioa-root .aioa-icon-grid .aioa-icon { width: 48px; }
+
+  /* Icon sizes: keep all five on one row (the "Extra small" caption is wider than its circle) */
+
+  .aioa-root .aioa-size-row { --scale: .7; gap: 12px 10px; }
+
+  .aioa-root .aioa-size-row .aioa-icon-caption { font-size: 12.5px; }
+
+  /* Tabs: labels may wrap to two lines, lock in the corner */
+
+  .aioa-root .aioa-tabs { gap: 4px; padding: 4px; }
+
+  .aioa-root .aioa-tab { position: relative; min-height: 54px; padding: 8px 6px; font-size: 13px; line-height: 1.25; }
+
+  .aioa-root .aioa-tab-lock { position: absolute; top: 4px; right: 4px; width: 18px; height: 18px; }
+
+  /* Paid Features */
+
+  .aioa-root .aioa-feature-title { font-size: 16px; }
+
+  .aioa-root .aioa-toggle-card { padding: 16px 18px; }
+
+  /* Lock card */
+
+  .aioa-root .aioa-lock { padding: 40px 10px 10px; }
+
+  .aioa-root .aioa-lock-card { padding: 22px 18px; }
+
+  .aioa-root .aioa-lock-text { font-size: 17px; }
+
+  /* Score: ring above the three figures */
+
+  .aioa-root .aioa-score-body { flex-direction: column; gap: 20px; }
+
+  .aioa-root .aioa-score-stats { width: 100%; }
+
+  .aioa-root .aioa-stat { padding: 0 10px; }
+
+  .aioa-root .aioa-stat-value { font-size: 20px; }
+
+  .aioa-root .aioa-stat-label,
+  .aioa-root .aioa-stat-count { font-size: 12.5px; }
+}
+
+@media (max-width: 420px) {
+  .aioa-root .aioa-size-row { justify-content: space-between; column-gap: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aioa-root *,
+  .aioa-root *::before,
+  .aioa-root *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

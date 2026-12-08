@@ -1,0 +1,24 @@
+{#
+  Settings > Icon type
+  The icon visitors click to open the widget (aioa-icon-type-1 ... AIOA_ICON_TYPE_COUNT),
+  shown in the chosen widget color. Icons are bundled in assets/images/icons.
+#}
+<section class="aioa-card" aria-labelledby="icon-type-title">
+  <h2 id="icon-type-title">Icon type</h2>
+  <p class="aioa-desc">The icon visitors click to open the widget.</p>
+
+  <fieldset class="aioa-fieldset">
+    <legend class="visually-hidden">Select icon type</legend>
+    <div class="aioa-icon-grid">
+      {% for i in range(1, cfg.AIOA_ICON_TYPE_COUNT + 1) %}
+        <div class="aioa-icon-option">
+          <input type="radio" class="aioa-radio" id="edit-type-{{ i }}" name="aioa_icon_type" value="aioa-icon-type-{{ i }}" {{ 'checked' if i == 1 else '' }} />
+          <label for="edit-type-{{ i }}" class="aioa-icon-label">
+            <span class="aioa-icon"><img src="{{ cfg.AIOA_ICON_BASE }}aioa-icon-type-{{ i }}.svg" alt="" width="32" height="32" loading="lazy" /></span>
+            <span class="visually-hidden">Type {{ i }}</span>
+          </label>
+        </div>
+      {% endfor %}
+    </div>
+  </fieldset>
+</section>

@@ -1,14 +1,13 @@
 Metadata-Version: 2.4
 Name: mezzanine-all-in-one-accessibility
-Version: 1.0.0
-Summary: All in One Accessibility widget improves Wagtail website ADA compliance and browser experience for ADA, WCAG 2.1, Section 508, Australian DDA, European EAA EN 301 549, UK Equality Act (EA), Israeli Standard 5568, California Unruh, Ontario AODA, Canada ACA, German BITV, and France RGAA Standards.
+Version: 1.0.2
+Summary: Website accessibility widget for improving WCAG 2.0, 2.1, 2.2 and ADA compliance!
 Home-page: https://www.skynettechnologies.com
 Author: Skynet Technologies USA LLC
 Author-email: developer3@skynettechnologies.com
 Classifier: Environment :: Web Environment
 Classifier: Framework :: Django
 Classifier: Framework :: Django :: 4.2
-Classifier: Framework :: Mezzanine
 Classifier: Intended Audience :: Developers
 Classifier: License :: OSI Approved :: BSD License
 Classifier: Operating System :: OS Independent
@@ -17,319 +16,294 @@ Classifier: Programming Language :: Python :: 3.11
 Classifier: Topic :: Internet :: WWW/HTTP
 Classifier: Topic :: Internet :: WWW/HTTP :: Dynamic Content
 Description-Content-Type: text/markdown
-Requires-Dist: Django==4.2
+Requires-Dist: Django<5,>=4.2
 Requires-Dist: Mezzanine<=6.1.1,>=5.1.0
+Requires-Dist: Jinja2>=3.0
 Dynamic: description-content-type
 
-## Requirements
+# All in One Accessibility® – Free ADA Accessibility Widget for Mezzanine
 
-The following versions of **Mezzanine** are supported:
+This [free Mezzanine accessibility plugin](https://www.skynettechnologies.com/all-in-one-accessibility) makes your website more usable for people with visual, auditory, motor, or cognitive disabilities. It supports assistive technologies and helps align with WCAG 2.1, 2.2, ADA, EAA, Section 508, France RGAA, California Unruh, European EAA EN 301 549, UK Equality Act, Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, UAE Disability Act (Federal Law No. 29 of 2006), Saudi Web Accessibility Standards, Qatar National e-Accessibility Policy, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA, and other [accessibility standards](https://www.skynettechnologies.com/accessibility-standards).
+
+This lightweight [free ADA accessibility widget](https://www.skynettechnologies.com/free-website-accessibility-widget) quickly adds essential accessibility features that support inclusive browsing and compliance efforts.
+
+## Highlights
+
+- **Free forever:** Essential accessibility features at no cost.
+- **Quick setup:** Installs in minutes with a lightweight script.
+- **Multilingual:** 190+ languages with automatic language detection.
+- **Customizable:** Match the widget's colors, size, icon, and position to your site's mobile and desktop designs.
+- **Free support:** Our support team helps with installation and any queries.
+- **Easy upgrade:** Upgrade to advanced accessibility anytime and get 100+ features, including screen reader, talk & type, and voice navigation. Try them with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription).
+
+## What You Get with the Free Widget
+
+- Auto-detect language
+- 190+ languages
+- Skip to Navigation / Content / Footer
+- Content adjustment options
+- Visual & color adjustments
+- Reading mask
+- Widget customization (colors, size, icon, and position)
+- Accessibility statement
+
+Explore the [**free accessibility widget features guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf).
+
+## Who Is the Free Widget For?
+
+Businesses, developers, agencies, content teams, ecommerce brands, educational institutions, and public-facing organizations using Mezzanine who want to improve WCAG accessibility, usability, and user experience quickly without complex development.
+
+## Why Choose This Free Widget?
+
+- Aligns with global accessibility standards.
+- Improves usability for people with visual, cognitive, and motor impairments.
+- Integrates smoothly with most Mezzanine themes and templates.
+- Supports multisite setups for global reach.
+- Free support from our team for installation and queries.
+- Core features at no cost.
+
+## Free vs Paid
+
+See the full [free widget vs paid app comparison](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video).
+
+## Security and Privacy
+
+- This free accessibility plugin follows several data and application security practices, including ISO 9001:2015 & ISO 27001:2022, GDPR, CCPA, COPPA, HIPAA, and SOC 2 Type II.
+- Skynet Technologies USA LLC is an organizational member of IAAP and W3C.
+- No personal data is intentionally stored by the plugin itself.
+- Site owners are responsible for reviewing their own compliance requirements.
+
+## Limitations
+
+- Some advanced features require a commercial subscription and Paid Add-ons.
+- The plugin improves accessibility and usability but is not a full replacement for manual WCAG remediation.
+
+For more details, visit [**Mezzanine accessibility plugin**](https://www.skynettechnologies.com/all-in-one-accessibility).
+
+## FAQs
+
+**Does this free accessibility plugin support multilingual Mezzanine sites?**
+
+Yes. It supports 190+ languages.
+
+**Which languages do the screen reader, virtual keyboard, and other advanced features support?**
+
+The widget interface supports 190+ languages. In the paid app, Screen Reader supports 100+, Voice Navigation 50+, Talk & Type 50+, Virtual Keyboard 40+, Dictionary Search 20+, and Live Site Translation 160+. [See language support details](https://www.skynettechnologies.com/all-in-one-accessibility/languages).
+
+**How can I upgrade from the free widget to the paid app?**
+
+Upgrade to a paid subscription with 100+ advanced features. Check out the [upgrade steps](https://www.skynettechnologies.com/blog/upgrade-from-all-in-one-accessibility-free-widget-to-premium-version).
+
+**What additional features are available in the paid version?**
+
+The paid app includes a screen reader, voice navigation, talk & type, virtual keyboard, dictionary search, 12 accessibility profiles tailored for different disability groups, Libras (Brazilian Sign Language), American Sign Language, automated compliance accessibility reports, AI-based remediation guidelines, and more. Explore the [paid accessibility app](https://www.skynettechnologies.com/all-in-one-accessibility) and buy now.
+
+**Can I try the paid app before buying?**
+
+Yes. The paid app comes with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription) that includes all features.
+
+**Which themes are supported?**
+
+Mezzanine's default theme, and many more.
+
+## Supported Languages (190+)
+
+English (USA), English (UK), English (Australian), English (Canadian), English (South Africa), Español, Español (Mexicano), Deutsch, عربى, Português, Português (Brazil), 日本語, Français, Italiano, Polski, Pусский, 中文, 中文 (Traditional), עִברִית, Magyar, Slovenčina, Suomenkieli, Türkçe, Ελληνικά, Latinus, Български, Català, Čeština, Dansk, Nederlands, हिंदी, Bahasa Indonesia, 한국인, Lietuvių, Bahasa Melayu, Norsk, Română, Slovenščina, Svenska, แบบไทย, Українська, Việt Nam, বাঙালি, සිංහල, አማርኛ, Hmoob, မြန်မာ, Eesti keel, latviešu, Cрпски, Hrvatski, ქართული, ʻŌlelo Hawaiʻi, Cymraeg, Cebuano, Samoa, Kreyòl ayisyen, Føroyskt, Crnogorski, Azerbaijani, Euskara, Tagalog, Galego, Norsk Bokmål, فارسی, ਪੰਜਾਬੀ, shqiptare, Hայերեն, অসমীয়া, Aymara, Bamanankan, беларускі, bosanski, Corsu, ދިވެހި, Esperanto, Eʋegbe, Frisian, guarani, ગુજરાતી, Hausa, íslenskur, Igbo, Gaeilge, basa jawa, ಕನ್ನಡ, қазақ, ខ្មែរ, Kinyarwanda, Kurdî, Кыргызча, ພາສາລາວ, Lingala, Luganda, lëtzebuergesch, македонски, Malagasy, മലയാളം, Malti, Maori, मराठी, Монгол, नेपाली, Sea, ଓଡିଆ, Afaan Oromoo, پښتو, Runasimi, संस्कृत, Gàidhlig na h-Alba, Sesotho, Shona, سنڌي, Soomaali, basa Sunda, kiswahili, тоҷикӣ, தமிழ், Татар, తెలుగు, ትግሪኛ, Tsonga, Türkmenler, Ride, اردو, ئۇيغۇر, o'zbek, isiXhosa, יידיש, Yoruba, Zulu, भोजपुरी, डोगरी, कोंकणी, Kurdî, Krio, मैथिली, Meiteilon, Mizo tawng, Sepedi, Ilocano, دری
+
+## Prerequisites
 
 - `Mezzanine>=5.1.0,<=6.1.1`
-
-# All in One Accessibility®
-
-## Enhance Your Website's Accessibility with All in One Accessibility®
-
-**Did you know?** Your website's accessibility can make or break your audience's experience. With the **All in One Accessibility AI Free Accessibility Widget**, you can instantly boost your site's inclusivity and support over **140+ languages**! Experience the power of **23 essential features** in our free version and take the first step towards creating a better web for everyone.
-
-### Why All in One Accessibility®?
-
-This lightweight and flexible widget is designed to improve your website’s compliance with **international accessibility standards**, including:
-
-### **International Standards**
-
-- **WCAG 2.0, 2.1, & 2.2** (Web Content Accessibility Guidelines)  
-- **ATAG 2.0** (Authoring Tool Accessibility Guidelines)  
-- **PDF/UA – ISO 14289** (Accessible PDF Format)
-
-### **United States**
-- **ADA (Americans with Disabilities Act)**  
-- **ADA Title III Website Accessibility**  
-- **Section 508 (U.S. Government Standard)**  
-- **California Unruh Civil Rights Act**  
-- **Texas Website Accessibility Compliance**  
-- **Florida Website Compliance**  
-- **Colorado Accessibility Law**  
-- **Kentucky Web Accessibility**  
-- **New York State Web Accessibility Policy**  
-- **Arizona ADA Compliance**  
-- **Connecticut ADA Web Accessibility**  
-- **Indiana Digital Accessibility**  
-- **Nevada ADA Compliance Requirements**  
-- **Georgia Website ADA Compliance**  
-- **Ohio ADA Compliance**  
-- **Michigan ADA Compliance**  
-- **Virginia Web Accessibility Legislation**  
-- **Kansas ADA Compliance**  
-- **Washington State ADA Compliance**
-
-### **Canada**
-- **AODA (Accessibility for Ontarians with Disabilities Act)**  
-- **ACA (Accessible Canada Act)**
-
-### **United Kingdom**
-- **UK Equality Act (EA)**
-
-### **European Union**
-- **EAA / EN 301 549 Accessibility**  
-- **EN 301 549 v4.1.1**
-
-### **France**
-- **RGAA (Référentiel Général d’Amélioration de l’Accessibilité)**
-
-### **Germany**
-- **BITV (Barrierefreie-Informationstechnik-Verordnung)**
-
-### **Italy**
-- **Italian Stanca Act**
-
-### **Spain**
-- **UNE 139803:2012**
-
-### **Austria**
-- **WZG (Austrian Web Accessibility Act)**
-
-### **Switzerland**
-- **Swiss Disability Discrimination Act (DDA)**
-
-### **Sweden**
-- **Swedish Discrimination Act (2008:567)**
-
-### **Israel**
-- **IS 5568 (Israeli Standard)**
-
-### **Australia**
-- **Australian DDA (Disability Discrimination Act)**
-
-### **India**
-- **RPD Act (Rights of Persons with Disabilities Act)**  
-- **GIGW 3.0 (Guidelines for Indian Government Websites)**
-
-### **Brazil**
-- **LBI 13.146/2015 (Brazilian Inclusion Law)**
-
-### **Mexico**
-- **ADA-Inspired Web Accessibility Compliance**
-
-### **Japan**
-- **JIS X 8341**
-
-### **South Korea**
-- **KWCAG 2.1 (Korean Web Content Accessibility Guidelines)**
-
-### **Singapore**
-- **DSS and SGDS (Design System and Digital Standards)**
-
-### **Malaysia**
-- **PWD Act 2008 (Persons with Disabilities Act)**
-
-### **Thailand**
-- **PDA 2013 (Persons with Disabilities Empowerment Act)**
-
-### **United Arab Emirates**
-- **UAE Disability Act (Federal Law No. 29 of 2006)**
-
-For more details on supported accessibility laws and standards, visit  
-**[All in One Accessibility Supported Standards](https://www.skynettechnologies.com/accessibility-standards)**
-
-By implementing the widget, you’re not only enhancing user experience but also minimizing the risk of costly accessibility lawsuits. For more details, visit **[All in One Accessibility®.](https://www.skynettechnologies.com/all-in-one-accessibility)**
-
-### Built for Excellence
-
-- Adheres to **ISO 9001:2015** & **ISO 27001:2013** standards.
-- Fully compliant with **GDPR** and **COPPA** regulations.
-- Proud member of **W3C** and the **International Association of Accessibility Professionals (IAAP)**.
-
-### Upgrade to Unlock Premium Features
-
-**Why stop at 23 features?** Unlock over **70+ advanced features** with our **paid subscription** and take your website’s accessibility to the next level. Compare the benefits of Free vs. Paid versions **[here](https://www.skynettechnologies.com/all-in-one-accessibility/features)**.
-
-Checkout the steps for upgrading **[Free to Paid Widget Upgrade Steps](https://www.skynettechnologies.com/blog/upgrade-all-in-one-accessibility-free-widget-to-paid-version#free-paid-version).**
-
-### Start Your Accessibility Journey Today
-
-Try it risk-free with our **10-day free trial**! Don’t wait, experience the benefits today. **[Click to get started](https://ada.skynettechnologies.us/trial-subscription?utm_source=all-in-one-accessibility&utm_medium=landing-page&utm_campaign=trial-subscription)** and join a growing community of forward-thinking businesses making the web accessible to everyone.
-
-**Your website’s accessibility journey begins here. Make an impact.**
-
-For more details, visit **[All in One Accessibility®](https://www.skynettechnologies.com/all-in-one-accessibility)** and transform your digital presence.
-
-### Supported Languages (140+ Languages)
-
-English (USA), English (UK), English (Australian), English (Canadian), English (South Africa), Español, Español (Mexicano), Deutsch, عربى, Português, Português (Brazil), 日本語, Français, Italiano, Polski, Pусский, 中文, 中文 (Traditional), עִברִית, Magyar, Slovenčina, Suomenkieli, Türkçe, Ελληνικά, Latinus, Български, Català, Čeština, Dansk, Nederlands, हिंदी, Bahasa Indonesia, 한국인, Lietuvių, Bahasa Melayu, Norsk, Română, Slovenščina, Svenska, แบบไทย, Українська, Việt Nam, বাঙালি, සිංහල, አማርኛ, Hmoob, မြန်မာ, Eesti keel, latviešu, Cрпски, Hrvatski, ქართული, ʻŌlelo Hawaiʻi, Cymraeg, Cebuano, Samoa, Kreyòl ayisyen, Føroyskt, Crnogorski, Azerbaijani, Euskara, Tagalog, Galego, Norsk Bokmål, فارسی, ਪੰਜਾਬੀ, shqiptare, Hայերեն, অসমীয়া, Aymara, Bamanankan, беларускі, bosanski, Corsu, ދިވެހި, Esperanto, Eʋegbe, Frisian, guarani, ગુજરાતી, Hausa, íslenskur, Igbo, Gaeilge, basa jawa, ಕನ್ನಡ, қазақ, ខ្មែរ, Kinyarwanda, Kurdî, Кыргызча, ພາສາລາວ, Lingala, Luganda, lëtzebuergesch, македонски, Malagasy, മലയാളം, Malti, Maori, मराठी, Монгол, नेपाली, Sea, ଓଡିଆ, Afaan Oromoo, پښتو, Runasimi, संस्कृत, Gàidhlig na h-Alba, Sesotho, Shona, سنڌي, Soomaali, basa Sunda, kiswahili, тоҷикӣ, தமிழ், Татар, తెలుగు, ትግሪኛ, Tsonga, Türkmenler, Ride, اردو, ئۇيغۇر, o'zbek, isiXhosa, יידיש, Yoruba, Zulu, भोजपुरी, डोगरी, कोंकणी, Kurdî, Krio, मैथिली, Meiteilon, Mizo tawng, Sepedi, Ilocano, دری.
-
-
-## Installation
-[`all-in-one-accessibility-introduction`](https://www.youtube.com/watch?v=PPQMWSzroAA) - introduction of All in One Accessibility widget .
-
----
+- Tested and verified on Mezzanine 6.1.1
 
 ## Installation
 
-- Run `pip install mezzanine-all-in-one-accessibility`
-- Add `accessibility` in `settings.INSTALLED_APPS`
-- Add `accessibility.context_processors.admin_AIOA` in `settings.TEMPLATES context_processors`
-- Add `<script id="aioa-adawidget" src="{{ AIOA_URL }}"></script>`put this line in your base.html footer
-- Run `python manage.py migrate`
-- Run `python manage.py runserver` for Restart your application server
+1. Install the package:
 
----
+   ```bash
+   pip install mezzanine-all-in-one-accessibility
+   ```
 
-## Usage
+2. Open `settings.py` and add the app and the middleware:
 
----
+   ```python
+   INSTALLED_APPS = [
+       # ...
+       "accessibility",
+   ]
 
-### Settings.INSTALLED_APPS
-Just add `accessibility` in to your setting.INSTALLED_APPS:
+   MIDDLEWARE = (
+       # ...
+       "accessibility.middleware.AccessibilityWidgetMiddleware",
+   )
+   ```
 
-```python
-INSTALLED_APPS = [
-    # ...
-    "accessibility",
-    # ...
-]
+   Put the middleware line at the **end** of `MIDDLEWARE` (below Mezzanine's `FetchFromCacheMiddleware`, and below `GZipMiddleware` if you use it).
 
+3. Create the settings table, then restart your server:
+
+   ```bash
+   python manage.py migrate
+   python manage.py runserver
+   ```
+
+   In production, also run `python manage.py collectstatic` (the settings page ships its own CSS, JavaScript and icons).
+
+4. Set up the widget as described under [Configuration](#configuration).
+
+The middleware adds the widget loader script to your website pages right before `</body>`, with your saved color, position, size and icon, so there is no template to edit. Admin pages, error pages and non-HTML responses are left alone.
+
+**Optional: place the script with a template tag**
+
+If you prefer to control where the script is printed, skip the middleware line and add this to your `base.html` (for example in the footer):
+
+```html
+{% load accessibility_tags %}
+{% aioa_widget %}
 ```
 
-### Settings.TEMPLATES
-Just add `accessibility.context_processors.admin_AIOA` in your setting.TEMPLATES:
-```python
-TEMPLATES = [
-    {
-        'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
-        'OPTIONS': {
-            'context_processors': [
-                'accessibility.context_processors.admin_AIOA',
-            ],
-        },
-    },
-]
-```
-
-### Base.html
-Just add this tag in your base.html footer(your main template of mezzanine website) `<script id="aioa-adawidget" src="{{ AIOA_URL }}"></script>`:
-```python
-  <footer>
-    <script id="aioa-adawidget" src="{{ AIOA_URL }}"></script>
-  </footer>
-```
-
-### Migrate
-Migrate your app
-```python
-python manage.py migrate
-
-```
-
-### Restart
-Restart your app server with this command and check the admin panel the model is ready to use
-```python
-python manage.py runserver
-```
-
-## CORS Policy Configuration
-
-To avoid CORS policy issues, ensure the following URLs are allowed in your website. These URLs should be added to your CORS configuration or trusted domains list.
-
-| **Domain**                         | **Description**                              | **Usage**                        |
-|------------------------------------|----------------------------------------------|----------------------------------|
-| `https://*.skynettechnologies.com` | Skynet Technologies (Global Domain)          | API access and resources         |
-| `https://*.skynettechnologies.us`  | Skynet Technologies (US Domain)              | API access and resources         |
-| `https://*.googleapis.com`         | Google APIs                                  | Services like Fonts, Translation |
-| `https://*.gstatic.com`            | Fonts APIs                                   | Custom Fonts                     |
-| `https://vlibras.gov.br`           | VLibras - Brazilian Sign Language Service    | Sign Language                    |
-
-
-## Instructions
-
-1. Update your server's CORS configuration to include these URLs.
-2. Ensure wildcard subdomains (`*`) are supported where necessary.
-3. Verify the application functionality by testing requests to these domains.
-4. If issues persist, consult the documentation for CORS configuration guidance.
+Package name: `mezzanine-all-in-one-accessibility`
 
 ## Configuration
 
-To configure the widget, access the Admin Panel and head to the **All in One Accessibility** menu in the dashboard. From there, you can register **[here](https://ada.skynettechnologies.us/trial-subscription)** with 10 Days free trial.
+Configure the widget from the Mezzanine admin panel.
+
+**Path:** Django Admin → Accessibility → All in One Accessibility
+
+**Steps:**
+
+1. Log in to the Mezzanine admin panel.
+2. Navigate to Django Admin → Accessibility → All in One Accessibility.
+3. Configure options (color, icon type, position, size).
+4. Save your changes.
+
+## Demo
+
+See how the widget performs with improved accessibility features:
+
+[![Free accessibility widget demo video](https://img.youtube.com/vi/VMHx30aUnR4/0.jpg)](https://www.youtube.com/watch?v=VMHx30aUnR4)
+
+## CORS Policy Configuration
+
+To avoid CORS policy issues, ensure the following URLs are allowed on your website. Add them to your CORS configuration or trusted domains list.
+
+| **Domain** | **Description** | **Usage** |
+| --- | --- | --- |
+| https://\*.skynettechnologies.com | Skynet Technologies (Global Domain) | API access and resources |
+| https://\*.skynettechnologies.us | Skynet Technologies (US Domain) | API access and resources |
+| https://skynetaccessibilityscan.com | SkynetAccessibility Scanner | Accessibility scan results and score |
+| https://\*.googleapis.com | Google APIs | Services like Fonts, Translation |
+| https://\*.gstatic.com | Fonts APIs | Custom Fonts |
+| https://vlibras.gov.br | VLibras – Brazilian Sign Language Service | Sign Language |
+| https://ipapi.co | ipapi – IP Geolocation API | Called once during installation to detect an EU location and add the EU-based widget script (endpoint: `/json/`) |
+
+**Instructions**
+
+1. Update your server's CORS configuration to include these URLs.
+2. Ensure wildcard subdomains (\*) are supported where necessary.
+3. Verify functionality by testing requests to these domains.
+4. If issues persist, consult the documentation for CORS configuration guidance.
 
 ## Documentation
-- **[All in One Accessibility - Features Guide](https://www.skynettechnologies.com/sites/default/files/accessibility-widget-features-list.pdf)**
 
-## Submit a Support Request
+- [**Free Accessibility Widget Features Guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf)
+- [**Free Widget vs Paid App Comparison**](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video)
 
-Please visit our **[support page](https://www.skynettechnologies.com/report-accessibility-problem)** and fill out the form. Our team will get back to you as soon as possible.
+## Support
 
-## Send Us an Email
+**Submit a Support Request**
 
-Alternatively, you can send an email to our support team:
-**[hello@skynettechnologies.com](mailto:hello@skynettechnologies.com)**
+Visit our [**support page**](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
+
+**Send Us an Email**
+
+Email our support team: [**hello@skynettechnologies.com**](mailto:hello@skynettechnologies.com)
 
 ## Accessibility Paid Add-on Services
 
-### **[Manual Accessibility Audit Report](https://www.skynettechnologies.com/all-in-one-accessibility/addons#manual-accessibility-audit-report)**
+[**Manual Accessibility Audit**](https://www.skynettechnologies.com/website-accessibility-audit)
 
-Enhance inclusivity and user experience by evaluating your website’s accessibility by accessibility experts.
-WCAG 2.0 / WCAG 2.1 / WCAG 2.2 Level AA conformance testing.
-Automated, semi-automated testing.
-Manual testing.
-Simple before-after UI/UX recommendations on how to fix the issues.
-Comprehensive audit report.
+- Evaluate your website's accessibility with a [web accessibility consultant](https://www.skynettechnologies.com/web-accessibility-consultant).
+- WCAG 2.0 / 2.1 / 2.2 Level AA conformance testing
+- Automated, semi-automated, and manual testing
+- Simple before-after UI/UX recommendations on how to fix the issues
+- Comprehensive audit report
 
-### **[Manual Accessibility Remediation](https://www.skynettechnologies.com/all-in-one-accessibility/addons#manual-accessibility-remediation)**
-Enhance website accessibility and inclusivity with our Manual Accessibility Remediation add-on. This service includes fixing accessibility issues and thorough remediation of your website manually. Our experts ensure accessibility with WCAG standards, improve user experience for those with disabilities, and provide a detailed report on the improvements made.
+[**Manual Accessibility Remediation**](https://www.skynettechnologies.com/full-website-accessibility-remediation)
 
-### **[PDF/Document Accessibility Remediation](https://www.skynettechnologies.com/all-in-one-accessibility/addons#pdf-document-remediation)**
-The PDF / Document Remediation provides a list of inaccessible PDFs and remediated PDFs from where you can request PDF remediation service.
- 
-### **[VPAT Report/Accessibility Conformance Report(ACR)](https://www.skynettechnologies.com/all-in-one-accessibility/addons#vpat-acr-report)**
-The Voluntary Product Accessibility Template (VPAT), also known as an ACR (Accessibility Conformance Report) starts with an audit and provides current details for an accessible website, application, or any other digital assets.
+Our experts manually fix accessibility issues across your website to meet WCAG standards, improve the experience for people with disabilities, and provide a detailed report of the improvements made.
 
-## Accessibility Widget Paid Add-ons
+[**VPAT Report / Accessibility Conformance Report (ACR)**](https://www.skynettechnologies.com/vpat-accessibility-conformance-report)
 
-### **[White Label](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)**
-Remove the Skynet technologies logo as well as all of the footer links, popups, report a problem link and more for full white label control.
+The Voluntary Product Accessibility Template (VPAT), also known as an Accessibility Conformance Report (ACR), starts with an audit and documents the current accessibility of a website, application, or other digital asset.
 
-### **[Live Site Translations](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)**
-Translate your site into over 140 languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
+## Accessibility Paid Add-ons
 
-###  **[Modify Accessibility Menu](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)**
-Build and fine-tune your widget with the Modify Menu option. Reorder, remove and restructure the widget buttons to fit your users’ specific accessibility needs.
+A faster, cost-effective way to extend accessibility across your website and documents.
 
-## Accessibility Partnership Opportunities
+[**SkynetAccessibility Scanner**](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)
 
-### **[Agencies Partnership](https://www.skynettechnologies.com/agency-partners)**
+Automatically scan and monitor your website for WCAG and ADA issues, and track compliance progress quickly.
 
-Partner with us as an agency to provide comprehensive accessibility solutions to your clients. Get access to exclusive resources, training, and support to help you implement and manage accessibility features effectively.
+[**SkynetA11y PDF Remediation**](https://www.skynettechnologies.com/pdf-accessibility-remediation)
 
-### **[Affiliated Partnership](https://www.skynettechnologies.com/affiliate-partner)**
+AI-powered PDF accessibility remediation - upload PDFs, scan website PDFs, and download remediated files.
 
-Join our affiliate program and earn commissions by promoting All in One Accessibility®. Share our Widget with your network and help businesses improve their website accessibility while generating revenue.
+[**MS Office File Accessibility Checker**](https://www.skynettechnologies.com/file-accessibility-checker)
 
-For more details, Please visit **[Partnership Opportunities Page](https://www.skynettechnologies.com/partner-program)**
+Microsoft Office files (Word, Excel, PowerPoint) accessible quickly and cost-effectively.
+
+[**Voice Search**](https://www.skynettechnologies.com/voice-enabled-search)
+
+Let visitors search your website using their voice.
+
+[**White Label Accessibility**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
+
+Remove the Skynet Technologies logo and all footer links, popups, the "report a problem" link, and more for full white-label control.
+
+[**Instant Live Site Translations**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
+
+Translate your website into 160+ languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
+
+[**Modify Accessibility Menu**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
+
+Reorder, remove, and restructure menu buttons to fit users' specific accessibility needs.
+
+## Partnership Opportunities
+
+[**Agency Accessibility Partnership**](https://www.skynettechnologies.com/agency-partners)
+
+Partner with us as an agency to provide comprehensive ADA, EAA, and WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
+
+[**Affiliate Partnership**](https://www.skynettechnologies.com/affiliate-partner)
+
+Earn commissions by promoting our accessibility solutions and help businesses improve their website accessibility.
+
+For more details, explore [**accessibility partnership opportunities**](https://www.skynettechnologies.com/partner-program).
 
 ## Screenshots
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-1-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-1-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-2-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-2-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-3-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-3-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-4-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-4-free.jpg?v=3)
 
-## Video
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-5-free.jpg?v=3)
 
-[![All in One Accessibility](https://img.youtube.com/vi/X70XtvGyvSs/0.jpg)](https://youtu.be/X70XtvGyvSs)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-6-free.jpg?v=3)
+
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-7-free.jpg?v=3)
 
 ## Credits
 
-This addon is developed and maintained by **[Skynet Technologies USA LLC](https://www.skynettechnologies.com)**
+This plugin is developed and maintained by [website accessibility remediation company](https://www.skynettechnologies.com/) – Skynet Technologies USA LLC.
 
 ## Current Maintainers
 
-- **[Skynet Technologies USA LLC](https://github.com/skynettechnologies)**
+- [**Skynet Technologies USA LLC**](https://github.com/skynettechnologies)
 
-## License
+---
 
-[MIT](LICENSE) © Skynet Technologies USA LLC
+_README Version: 26.10.27_

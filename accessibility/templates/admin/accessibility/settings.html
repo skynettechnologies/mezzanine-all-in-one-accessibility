@@ -1,0 +1,18 @@
+{% extends "admin/base_site.html" %}
+
+{# All in One Accessibility settings page, inside the Django admin (accessibility/admin.py) #}
+
+{% block extrastyle %}{{ block.super }}
+{% for url in aioa_styles %}<link rel="stylesheet" href="{{ url }}">
+{% endfor %}{% endblock %}
+
+{% block bodyclass %}{{ block.super }} aioa-admin-page{% endblock %}
+
+{# The page prints its own title #}
+{% block content_title %}{% endblock %}
+
+{% block content %}
+{{ aioa_html }}
+{% for url in aioa_scripts %}<script src="{{ url }}" defer></script>
+{% endfor %}
+{% endblock %}

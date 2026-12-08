@@ -124,4 +124,8 @@ class AllInOneAccessibility(models.Model):
     )
     
     def __str__(self):
-        return "All In One Accessibility"
+        return "All in One Accessibility"
+    
+    class Meta:
+        verbose_name = "All in One Accessibility"
+        verbose_name_plural = "All in One Accessibility"

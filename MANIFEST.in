@@ -1,3 +1,6 @@
 # Include all templates and static files
 recursive-include accessibility/static *
 recursive-include accessibility/templates *
+recursive-include accessibility/aioa/templates *
+include README.md
+global-exclude __pycache__ *.py[cod] .accessibility_api_called.json
